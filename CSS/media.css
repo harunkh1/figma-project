@@ -1,0 +1,363 @@
+@media(min-width:0px) and (max-width:576px) {
+    .header-buttons {
+        display: none;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    .section-1 {
+        flex-wrap: wrap;
+    }
+
+    .s1-left-part {
+        gap: 10px;
+    }
+
+    .s1-left-part h1 {
+        font-size: 40px;
+    }
+
+    .s1-left-part p {
+        font-size: 20px;
+    }
+
+    .s1-right-inner {
+        width: 350px;
+        height: 380px;
+    }
+
+    .s1-list {
+        font-size: 18px;
+    }
+
+    .s1-buttons {
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .section-2 {
+        padding: 20px;
+        gap: 20px;
+        margin-left: 10px;
+        margin: 0px;
+    }
+
+    .s2-inner {
+        max-width: 100px;
+        margin: 0px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .s2-inner h2 {
+        font-size: 20px;
+    }
+
+    .section-3 {
+        padding: 0px;
+    }
+
+    .s3-heading h2 {
+        font-size: 28px;
+    }
+
+    .section5-left-part {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .section4-heading h1 {
+        font-size: 35px;
+    }
+
+    .section5-left-part p {
+        font-size: 15px;
+    }
+
+    .section6-heading h1 {
+        font-size: 36px;
+    }
+
+    .section7-inner {
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .section7-heading h1 {
+        font-size: 32px;
+    }
+
+    .section8-heading h1 {
+        font-size: 35px;
+    }
+
+    .section10-inner h4 {
+        font-size: 35px;
+    }
+
+    .section-9 {
+        display: none;
+    }
+
+    .section-11 {
+        display: none;
+    }
+}
+
+@media(min-width:577px) and (max-width:1200px) {
+    .primary-button {
+        font-size: 30px;
+        padding: 16px 48px;
+        font-weight: 600;
+    }
+
+    header {
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+
+    .section-1 {
+        justify-content: center;
+        gap: 50px;
+    }
+
+    .s1-left-part {
+        max-width: 900px;
+        gap: 20px;
+    }
+
+    .s1-left-part h1 {
+        font-size: 65px;
+    }
+
+    .s1-left-part p {
+        font-size: 28px;
+    }
+
+    .s1-list {
+        font-size: 30px;
+        gap: 20px;
+    }
+
+    .s1-right-part {
+        width: 700px;
+        height: 700px;
+    }
+
+    .s1-right-inner {
+        width: 600px;
+        height: 600px;
+    }
+
+    .s1-form {
+        width: 700px;
+        height: 600px;
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    .s1-form label {
+        font-size: 20px;
+    }
+
+    .s1-form input {
+        padding: 10px;
+    }
+
+    .section-2 {
+        gap: 40px;
+    }
+
+    .s2-inner h2 {
+        font-size: 30px;
+    }
+
+    .s2-inner p {
+        font-size: 20px;
+    }
+
+    .s2-inner {
+        margin-right: 50px;
+    }
+
+    .s3-heading h2 {
+        font-size: 45px;
+    }
+
+    .s3-boxes {
+        gap: 10px;
+    }
+
+    .section4-inner {
+        justify-content: center;
+    }
+
+    .section4-box {
+        width: 400px;
+    }
+
+    .section4-box img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .section4-box h4 {
+        font-size: 35px;
+    }
+
+    .section4-box p {
+        font-size: 20px;
+    }
+
+    .section5-inner {
+        justify-content: center;
+    }
+
+    .section5-left-part {
+        max-width: 900px;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .section5-left-part h1 {
+        font-size: 60px;
+    }
+
+    .section5-left-part p {
+        font-size: 19px;
+    }
+
+    .s5-inner-box {
+        max-width: 800px;
+    }
+
+    .s5-inner-box img {
+        width: 150px;
+    }
+
+    .s5-inner-box h5 {
+        font-size: 30px;
+    }
+
+    .s5-inner-box p {
+        font-size: 20px;
+    }
+
+    .section5-right-part {
+        max-width: 900px;
+    }
+
+    .section6-tabs {
+        gap: 60px;
+    }
+
+    .section6-tabs a {
+        font-size: 20px;
+    }
+
+    .s6-mid-left {
+        max-width: 900px;
+        padding: 0px 0px;
+        margin-left: 20px;
+    }
+
+    .s6-mid-inner {
+        font-size: 32px;
+    }
+
+    .s6-mid-inner img {
+        width: 50px;
+    }
+
+    .s6-mid-right {
+        max-width: 900px;
+        padding: 0px 0px;
+        margin-left: 20px;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+
+    .section7-inner {
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .section7-heading h1 {
+        font-size: 50px;
+    }
+
+    .section7-heading p {
+        font-size: 25px;
+    }
+
+    .s7-box {
+        width: 400px;
+    }
+
+    .s7-box img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .s7-box h4 {
+        font-size: 25px;
+    }
+
+    .s7-box p {
+        font-size: 20px;
+    }
+
+    .section8-heading h1 {
+        font-size: 50px;
+    }
+
+    .section8-heading p {
+        font-size: 20px;
+    }
+
+    .s8-box {
+        width: 850px;
+    }
+
+    .s8-box-img h4 {
+        font-size: 30px;
+    }
+
+    .s8-box-img p {
+        font-size: 20px;
+    }
+
+    .section8-middle p {
+        font-size: 20px;
+    }
+
+    .section10-inner {
+        max-width: 870px;
+    }
+
+    .section10-inner p {
+        font-size: 20px;
+    }
+
+    .accordion-header {
+        font-size: 20px;
+    }
+
+    .section-11 img {
+        width: 90%;
+    }
+
+    .upper-footer p {
+        font-size: 20px;
+    }
+}
